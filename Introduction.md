@@ -5,3 +5,7 @@ If you are a researcher, you will find that JaCoP is an easy to use tool, easy t
 JaCoP is continuously under development. It is unfortunately rarely fully 100% backward compatible, as not only new constraints are added, but also internals of the engine are being improved. The authors have concentrated on the core functionality of the constraints, therefore there is no graphical interface available yet, which would help in tasks like programs debugging. However, we provide a data generator search plugin to generate data for visualisation framework CP-viz.
 
 There are quite many other constraint tools which have been implemented since the inception of JaCoP. Every system is different as they trade extendability, functionality, ease of development for efficiency in a different way. There are tools which sacrifice everything for efficiency, other tools which choose C++ over Java to avoid costs associated with executing Java programs. Our own experiments and the results of Minizinc Challenge competition indicate that JaCoP is a very good Java solver, it may be even faster than good C++ based solver due to rich library of global constraints. If you are looking for easy to use, easy to maintain, easy to extend and efficient solver written in Java then JaCoP is a must try for you.
+
+We have JaCoP guide available under
+[HTML format]( http://jacopguide.osolpro.com/guideJaCoP.html)
+[PDF format](http://jacopguide.osolpro.com/guideJaCoP.pdf)
