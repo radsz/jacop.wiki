@@ -1,8 +1,8 @@
 JaCoP
 
 JaCoP solver is Java-based open source solver developed and maintained mainly by two people 
-Krzysztof Kuchcinski - Dept. of Computer Science, Lund University, Sweden, 
-and Radoslaw Szymanek - migrosonline.ch, Switzerland.
+Krzysztof Kuchcinski - retired professor/head of Dept. of Computer Science, Lund University, Sweden, 
+and Radoslaw Szymanek - Staff Software Engineer at migrosonline.ch, Switzerland.
  
 Moreover a number of students have contributed to the solver by programming first versions 
 of different global constraints and set constraints. The solver is being used in academia 
