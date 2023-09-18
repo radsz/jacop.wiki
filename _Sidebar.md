@@ -1,4 +1,5 @@
-# My menu
+# JaCoP (Java Constraint Programming) solver wiki
+
 * [Overview][overview]
 * [Introduction][introduction]
 * [Developers][developers]
