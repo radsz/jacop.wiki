@@ -8,7 +8,7 @@ There are quite many other constraint tools which have been implemented since th
 
 We have JaCoP guide available under
 [HTML format]( http://jacopguide.osolpro.com/guideJaCoP.html)
-[PDF format](http://jacopguide.osolpro.com/guideJaCoP.pdf)
+[PDF format](https://github.com/radsz/jacop/tree/develop/doc/jacopguide)
 
 We are getting more and more emails asking for help. We do help by writing back to you but we would like to encourage you to submit your questions/suggestions to[ Help forum](http://sourceforge.net/projects/jacop-solver/forums/forum/1220992) available on SourceForge. Hopefully we will create a vibrant community of users helping each other giving us more time to work on improving JaCoP.
 
