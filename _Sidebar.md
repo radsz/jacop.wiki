@@ -2,6 +2,7 @@
 
 * [Introduction][introduction]
 * [Developers][developers]
+* [Documentation][documentation]
 * [Licensing][licensing]
 * [Consultancy][consultancy]
 
@@ -9,3 +10,4 @@
 [introduction]: https://github.com/radsz/jacop/wiki/Introduction
 [licensing]: https://github.com/radsz/jacop/wiki/Licensing
 [consultancy]: https://github.com/radsz/jacop/wiki/Consultancy
+[documentation]: https://github.com/radsz/jacop/wiki/Documentation
